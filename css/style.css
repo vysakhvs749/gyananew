@@ -1549,7 +1549,7 @@ Scroll To Top style
   overflow: hidden;
   text-transform: uppercase;
   color: #ffffff;
-  background: #AD452F;
+  background: #00509e;
 }
 .btn-style-two:before {
   position: absolute;
@@ -2433,7 +2433,7 @@ Main Header
   font-weight: 400;
 }
 .main-header .info-btn i {
-  background-color: #AD452F;
+  background-color: #00509e;
   color: #fff;
   border-radius: 50%;
   font-size: 16px;
@@ -3901,7 +3901,7 @@ Section Title
   position: relative;
 }
 .about-section-one .image-column .image-1:before {
-  background-color: #AD452F;
+  background-color: #00509e;
   content: "";
   height: 110px;
   position: absolute;
@@ -3944,7 +3944,7 @@ Section Title
   bottom: -70px;
   -webkit-box-shadow: 0 15px 60px rgba(0, 0, 0, 0.08);
           box-shadow: 0 15px 60px rgba(0, 0, 0, 0.08);
-  color: #AD452F;
+  color: #00509e;
   font-size: 18px;
   left: 160px;
   line-height: 26px;
@@ -6696,7 +6696,7 @@ Section Title
           transform: rotateY(180deg);
 }
 .counter-block .icon {
-  background-color: #ad452f;
+  background-color: #00509e;
   border-radius: 50%;
   color: var(--theme-color-white);
   display: block;
@@ -7056,7 +7056,7 @@ Section Title
   }
 }
 .why-choose-us-one .info-column .info-box {
-  background-color: #ad452f;
+  background-color: #00509e;
   margin-left: -60px;
   margin-right: 70px;
   margin-top: 30px;
@@ -13452,7 +13452,7 @@ Sidebar
 ***/
 .main-footer {
   background-color: #181818;
-  background-image: url(../images/bg-1.png);
+  background-image: url(../images/bg-1.jpg);
   background-repeat: no-repeat;
   background-position: center;
   overflow: hidden;
